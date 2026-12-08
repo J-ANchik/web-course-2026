@@ -3,11 +3,11 @@ import TodoItem from './TodoItem';
 // список задач, сам ничего не хранит - просто рисует то что пришло в todos
 export function TodoList({ todos, onToggle, onDelete }) {
   if (todos.length === 0) {
-    return <p style={{ color: '#888' }}>Список задач пуст</p>;
+    return <p className="empty">Список задач пуст</p>;
   }
 
   return (
-    <ul style={{ listStyle: 'none', padding: 0 }}>
+    <ul className="todo-list">
       {todos.map((todo) => (
         <TodoItem
           key={todo.id}   // key обязательно, берём id

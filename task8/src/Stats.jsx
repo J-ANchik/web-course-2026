@@ -5,7 +5,7 @@ function Stats({ todos }) {
   let left=total-done                            // оставшиеся
 
   return (
-    <p>Всего: {total}, Осталось: {left}, Выполнено: {done}</p>
+    <p className="stats">Всего: {total}, Осталось: {left}, Выполнено: {done}</p>
   )
 }
 

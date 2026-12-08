@@ -3,6 +3,7 @@ import { TodoForm } from './TodoForm'
 import Filters from './Filters'
 import Stats from './Stats'
 import { TodoList } from './TodoList'
+import './App.css'   // подключаем стили
 
 export default function App() {
   console.log("RErender App")
@@ -47,7 +48,7 @@ export default function App() {
   let visibleTodos=todos.filter(currentFilter.check)  // в стейте todos остаются ВСЕ задачи, фильтруем только для показа
 
   return (
-    <div style={{ padding: "20px", maxWidth: "400px", fontFamily: "sans-serif" }}>
+    <div className="app">
       <h2>Мои задачи</h2>
       <TodoForm onAdd={handleAdd} />
       <Filters filters={filters} currentFilter={filter} onChangeFilter={setFilter} />

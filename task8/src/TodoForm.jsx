@@ -27,22 +27,22 @@ export function TodoForm({ onAdd }) {
   };
 
   return (
-    <form onSubmit={handleSubmit} style={{ marginBottom: '20px' }}>
-      <div style={{ display: 'flex', gap: '8px' }}>
+    <form onSubmit={handleSubmit} className="todo-form">
+      <div className="todo-form-row">
         <input
           type="text"
+          className="todo-input"
           value={text}
           onChange={(e) => {setText(e.target.value); setError('')}}
           placeholder="Новая задача..."
-          style={{ flex: 1, padding: '6px' }}
         />
         <select value={type} onChange={(e)=>setType(e.target.value)}>
             <option value="active">Невыполненная</option>
             <option value="done">Выполненная</option>
         </select>
-        <button type="submit">Добавить</button>
+        <button type="submit" className="add-btn">Добавить</button>
       </div>
-      {error!=='' && <p style={{color:'red', margin:'6px 0 0'}}>{error}</p>}
+      {error!=='' && <p className="error">{error}</p>}
     </form>
   );
 }

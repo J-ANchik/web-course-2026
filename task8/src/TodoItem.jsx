@@ -4,21 +4,18 @@ function TodoItem({ todo, onToggle, onDelete }) {
 
     console.log('render '+todo.text)   // смотрим когда перерисовывается (пригодится во 2 части)
   return (
-    <li
-      style={{
-        display: 'flex',  gap: '10px', padding: '8px', border: '1px solid #ddd', marginBottom:'4px'}}
-    >
+    <li className={'todo-item' + (todo.completed ? ' done' : '')}>   {/* done - для зачёркивания */}
       <input
         type="checkbox"
         checked={todo.completed}
         onChange={() => onToggle(todo.id)}
       />
 
-      <span style={{ flex: 1, textDecoration: todo.completed ? 'line-through' : 'none', color: todo.completed ? '#888' : 'black' }}>
+      <span className="todo-text">
         {todo.text}
       </span>
 
-      <button onClick={() => onDelete(todo.id)} style={{ color: 'red' }}>
+      <button onClick={() => onDelete(todo.id)} className="del-btn">
         Удалить
       </button>
     </li>
