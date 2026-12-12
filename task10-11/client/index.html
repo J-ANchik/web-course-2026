@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zen-Money</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Zen-Money</h1>
+    <button id="theme" type="button">Сменить тему</button>
+  </header>
+  <p id="message" role="alert"></p>
+  <section id="summary" aria-label="Сводка по показанным операциям">
+    <p>Доходы <strong id="income" class="income"></strong></p>
+    <p>Расходы <strong id="expense" class="expense"></strong></p>
+    <p>Баланс <strong id="balance"></strong></p>
+  </section>
+  <main>
+    <section>
+      <form id="op-form">
+        <h2 id="form-title">Новая операция</h2>
+        <label>Сумма <input name="amount" type="number" min="0.01" step="0.01" required></label>
+        <label>Тип <select name="type">
+          <option value="expense">Расход</option><option value="income">Доход</option>
+        </select></label>
+        <label>Категория <select name="category_id" required></select></label>
+        <label>Дата <input name="date" type="date" required></label>
+        <label>Комментарий <input name="comment" maxlength="100"></label>
+        <button id="save">Добавить</button>
+        <button id="cancel" type="button" hidden>Отменить</button>
+      </form>
+      <form id="category-form">
+        <h2>Своя категория</h2>
+        <label>Название <input name="name" maxlength="30" required></label>
+        <label>Тип <select name="type">
+          <option value="expense">Расход</option><option value="income">Доход</option>
+        </select></label>
+        <button>Создать</button>
+      </form>
+    </section>
+    <section>
+      <form id="filters">
+        <label>Тип <select name="type">
+          <option value="">Все</option><option value="expense">Расходы</option><option value="income">Доходы</option>
+        </select></label>
+        <label>Категория <select name="category_id"></select></label>
+        <label>С <input name="from" type="date"></label>
+        <label>По <input name="to" type="date"></label>
+        <button type="reset">Сбросить</button>
+      </form>
+      <ul id="list"></ul>
+    </section>
+  </main>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
