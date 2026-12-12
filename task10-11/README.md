@@ -2,7 +2,7 @@
 
 Приложение для учёта доходов и расходов. Сервер написан на Node.js и Express, данные хранятся в SQLite, клиент сделан на HTML, CSS и JavaScript без фреймворков.
 
-https://<username>.github.io/web-course-2026/task10-11/
+https://j-anchik.github.io/web-course-2026/task10-11/
 Для работы с данными сначала запустите сервер: cd server, npm install, npm start.
 
 
