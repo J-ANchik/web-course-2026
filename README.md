@@ -1,1 +1,2 @@
-Установка: `npm install`. Запуск: `npm start` (или `node server.js`), http://localhost:3001
+# web-course-2026
+Новосад Ян-Август Геннадьевич, 3 курс 5 группа
